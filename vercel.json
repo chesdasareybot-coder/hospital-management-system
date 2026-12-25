@@ -17,8 +17,5 @@
       "dest": "/api/index.php",
       "src": "/(.*)"
     }
-  ],
-  "env": {
-    "APP_DEBUG": "true"
-  }
+  ]
 }
