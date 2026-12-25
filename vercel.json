@@ -1,1 +1,24 @@
-{"$schema":"https://openapi.vercel.sh/vercel.json","buildCommand":null,"framework":null,"functions":{"api/index.php":{"runtime":"vercel-php@0.7.4"}},"installCommand":null,"routes":[{"dest":"/public/$1","src":"/(favicon.ico|robots.txt)"},{"dest":"/api/index.php","src":"/(.*)"}]}
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": null,
+  "framework": null,
+  "functions": {
+    "api/index.php": {
+      "runtime": "vercel-php@0.7.4"
+    }
+  },
+  "installCommand": null,
+  "routes": [
+    {
+      "dest": "/public/$1",
+      "src": "/(favicon.ico|robots.txt)"
+    },
+    {
+      "dest": "/api/index.php",
+      "src": "/(.*)"
+    }
+  ],
+  "env": {
+    "APP_DEBUG": "true"
+  }
+}
