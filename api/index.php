@@ -1,4 +1,5 @@
 <?php
+ini_set('display_errors','1'); error_reporting(E_ALL);
 // Vercel serverless entry: writable paths must live in /tmp
 $db = '/tmp/database.sqlite';
 if (!file_exists($db)) { copy(__DIR__ . '/../database/database.sqlite', $db); }
